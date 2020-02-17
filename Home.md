@@ -114,7 +114,7 @@ take(n) - Return an array with the first n elements of the dataset
 
 ![](https://github.com/saxena-anshit/ICP4/blob/master/screenshorts/actionsouput.png)
 
-##References
+## References
 
 Spark Guide - https://spark.apache.org/docs/latest/rdd-programming-guide.html
 
